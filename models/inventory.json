@@ -1,0 +1,739 @@
+[
+
+    {
+        "group_id": 4815000000044236,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Wall-hung ceramic toilet",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Type",
+        "name": "Sanitary-wallhung-toilet",
+        "rate": 150,
+        "purchase_rate": 120,
+        "reorder_level": 10,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 20,
+                "initial_stock_rate": 10000
+            }
+        ],
+        "vendor_id": 4815000000044096,
+        "vendor_name": "Hindware",
+        "sku": "SW001",
+        "upc": 111111111175,
+        "ean": 111111111176,
+        "isbn": 111111111177,
+        "part_number": 111111111178,
+        "attribute_option_name1": "Wall-Hung",
+        "purchase_description": "Wall-hung ceramic toilet purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Premium"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044237,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Single-lever basin mixer faucet",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Finish",
+        "name": "Sanitary-basinmixer-chrome",
+        "rate": 80,
+        "purchase_rate": 65,
+        "reorder_level": 15,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 50,
+                "initial_stock_rate": 5000
+            }
+        ],
+        "vendor_id": 4815000000044097,
+        "vendor_name": "Jaquar",
+        "sku": "SW002",
+        "upc": 111111111179,
+        "ean": 111111111180,
+        "isbn": 111111111181,
+        "part_number": 111111111182,
+        "attribute_option_name1": "Chrome",
+        "purchase_description": "Single-lever basin mixer faucet purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Modern"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044238,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Ceramic wash basin",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Size",
+        "name": "Sanitary-washbasin-18inch",
+        "rate": 100,
+        "purchase_rate": 80,
+        "reorder_level": 12,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 30,
+                "initial_stock_rate": 7000
+            }
+        ],
+        "vendor_id": 4815000000044098,
+        "vendor_name": "CERA",
+        "sku": "SW003",
+        "upc": 111111111183,
+        "ean": 111111111184,
+        "isbn": 111111111185,
+        "part_number": 111111111186,
+        "attribute_option_name1": "18-Inch",
+        "purchase_description": "Ceramic wash basin purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Compact"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044239,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Overhead rain shower",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Finish",
+        "name": "Sanitary-rainshower-matte",
+        "rate": 120,
+        "purchase_rate": 95,
+        "reorder_level": 8,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 25,
+                "initial_stock_rate": 8000
+            }
+        ],
+        "vendor_id": 4815000000044099,
+        "vendor_name": "Parryware",
+        "sku": "SW004",
+        "upc": 111111111187,
+        "ean": 111111111188,
+        "isbn": 111111111189,
+        "part_number": 111111111190,
+        "attribute_option_name1": "Matte Black",
+        "purchase_description": "Overhead rain shower purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Luxury"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044240,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Floor-mounted EWC toilet",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Type",
+        "name": "Sanitary-ewc-floormount",
+        "rate": 180,
+        "purchase_rate": 140,
+        "reorder_level": 10,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 15,
+                "initial_stock_rate": 12000
+            }
+        ],
+        "vendor_id": 4815000000044100,
+        "vendor_name": "Kohler",
+        "sku": "SW005",
+        "upc": 111111111191,
+        "ean": 111111111192,
+        "isbn": 111111111193,
+        "part_number": 111111111194,
+        "attribute_option_name1": "Floor-Mounted",
+        "purchase_description": "Floor-mounted EWC toilet purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Ergonomic"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044241,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Sensor faucet for wash basin",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Feature",
+        "name": "Sanitary-sensorfaucet",
+        "rate": 200,
+        "purchase_rate": 160,
+        "reorder_level": 5,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 10,
+                "initial_stock_rate": 15000
+            }
+        ],
+        "vendor_id": 4815000000044101,
+        "vendor_name": "Duravit",
+        "sku": "SW006",
+        "upc": 111111111195,
+        "ean": 111111111196,
+        "isbn": 111111111197,
+        "part_number": 111111111198,
+        "attribute_option_name1": "Touchless",
+        "purchase_description": "Sensor faucet purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Hygienic"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044242,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Ceramic bidet",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Type",
+        "name": "Sanitary-bidet-ceramic",
+        "rate": 250,
+        "purchase_rate": 200,
+        "reorder_level": 8,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 12,
+                "initial_stock_rate": 18000
+            }
+        ],
+        "vendor_id": 4815000000044102,
+        "vendor_name": "ESSCO",
+        "sku": "SW007",
+        "upc": 111111111199,
+        "ean": 111111111200,
+        "isbn": 111111111201,
+        "part_number": 111111111202,
+        "attribute_option_name1": "Standalone",
+        "purchase_description": "Ceramic bidet purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Premium"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044243,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Wall-mounted urinal",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Feature",
+        "name": "Sanitary-urinal-touchless",
+        "rate": 300,
+        "purchase_rate": 240,
+        "reorder_level": 6,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 10,
+                "initial_stock_rate": 20000
+            }
+        ],
+        "vendor_id": 4815000000044103,
+        "vendor_name": "Geberit",
+        "sku": "SW008",
+        "upc": 111111111203,
+        "ean": 111111111204,
+        "isbn": 111111111205,
+        "part_number": 111111111206,
+        "attribute_option_name1": "Touchless",
+        "purchase_description": "Wall-mounted touchless urinal purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Water-Saving"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044244,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Acrylic bathtub",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Size",
+        "name": "Sanitary-bathtub-5ft",
+        "rate": 500,
+        "purchase_rate": 400,
+        "reorder_level": 5,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 8,
+                "initial_stock_rate": 35000
+            }
+        ],
+        "vendor_id": 4815000000044104,
+        "vendor_name": "Plantex",
+        "sku": "SW009",
+        "upc": 111111111207,
+        "ean": 111111111208,
+        "isbn": 111111111209,
+        "part_number": 111111111210,
+        "attribute_option_name1": "5-Foot",
+        "purchase_description": "Acrylic bathtub purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Luxury"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044245,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Pillar cock faucet",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Finish",
+        "name": "Sanitary-pillarfaucet-brass",
+        "rate": 50,
+        "purchase_rate": 40,
+        "reorder_level": 20,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 60,
+                "initial_stock_rate": 3000
+            }
+        ],
+        "vendor_id": 4815000000044105,
+        "vendor_name": "American Standard",
+        "sku": "SW010",
+        "upc": 111111111211,
+        "ean": 111111111212,
+        "isbn": 111111111213,
+        "part_number": 111111111214,
+        "attribute_option_name1": "Brass",
+        "purchase_description": "Pillar cock faucet purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat15": "string",
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Classic"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044246,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Rimless wall-hung toilet",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Feature",
+        "name": "Sanitary-rimless-toilet",
+        "rate": 200,
+        "purchase_rate": 160,
+        "reorder_level": 8,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 15,
+                "initial_stock_rate": 15000
+            }
+        ],
+        "vendor_id": 4815000000044106,
+        "vendor_name": "Ruhe",
+        "sku": "SW011",
+        "upc": 111111111215,
+        "ean": 111111111216,
+        "isbn": 111111111217,
+        "part_number": 111111111218,
+        "attribute_option_name1": "Rimless",
+        "purchase_description": "Rimless wall-hung toilet purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Hygienic"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044247,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Shower panel with jets",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Feature",
+        "name": "Sanitary-showerpanel-jets",
+        "rate": 350,
+        "purchase_rate": 280,
+        "reorder_level": 5,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 10,
+                "initial_stock_rate": 25000
+            }
+        ],
+        "vendor_id": 4815000000044107,
+        "vendor_name": "East India Company",
+        "sku": "SW012",
+        "upc": 111111111219,
+        "ean": 111111111220,
+        "isbn": 111111111221,
+        "part_number": 111111111222,
+        "attribute_option_name1": "Multi-Jet",
+        "purchase_description": "Shower panel with jets purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Spa-Like"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044248,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Ceramic pedestal basin",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Size",
+        "name": "Sanitary-pedestalbasin-20inch",
+        "rate": 120,
+        "purchase_rate": 95,
+        "reorder_level": 10,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 25,
+                "initial_stock_rate": 8000
+            }
+        ],
+        "vendor_id": 4815000000044108,
+        "vendor_name": "Vishal Constructions",
+        "sku": "SW013",
+        "upc": 111111111223,
+        "ean": 111111111224,
+        "isbn": 111111111225,
+        "part_number": 111111111226,
+        "attribute_option_name1": "20-Inch",
+        "purchase_description": "Ceramic pedestal basin purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Elegant"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044249,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Waterless urinal",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Feature",
+        "name": "Sanitary-urinal-waterless",
+        "rate": 280,
+        "purchase_rate": 220,
+        "reorder_level": 7,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 12,
+                "initial_stock_rate": 19000
+            }
+        ],
+        "vendor_id": 4815000000044109,
+        "vendor_name": "Jagadamba Traders",
+        "sku": "SW014",
+        "upc": 111111111227,
+        "ean": 111111111228,
+        "isbn": 111111111229,
+        "part_number": 111111111230,
+        "attribute_option_name1": "Waterless",
+        "purchase_description": "Waterless urinal purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Eco-Friendly"
+            }
+        ]
+    },
+    {
+        "group_id": 4815000000044250,
+        "group_name": "Sanitaryware",
+        "unit": "qty",
+        "documents": ["string"],
+        "item_type": "inventory",
+        "product_type": "goods",
+        "is_taxable": true,
+        "tax_id": 4815000000044043,
+        "description": "Dual-flush cistern",
+        "purchase_account_id": 4815000000035003,
+        "inventory_account_id": 4815000000035001,
+        "attribute_name1": "Feature",
+        "name": "Sanitary-cistern-dualflush",
+        "rate": 60,
+        "purchase_rate": 45,
+        "reorder_level": 15,
+        "locations": [
+            {
+                "location_id": "460000000038080",
+                "initial_stock": 40,
+                "initial_stock_rate": 4000
+            }
+        ],
+        "vendor_id": 4815000000044110,
+        "vendor_name": "Signature Hardware",
+        "sku": "SW015",
+        "upc": 111111111231,
+        "ean": 111111111232,
+        "isbn": 111111111233,
+        "part_number": 111111111234,
+        "attribute_option_name1": "Dual-Flush",
+        "purchase_description": "Dual-flush cistern purchase",
+        "item_tax_preferences": [
+            {
+                "tax_id": 4815000000044043,
+                "tax_specification": "intra"
+            }
+        ],
+        "hsn_or_sac": 85423100,
+        "sat_item_key_code": "string",
+        "unitkey_code": "string",
+        "custom_fields": [
+            {
+                "customfield_id": "46000000012845",
+                "value": "Water-Saving"
+            }
+        ]
+    }
+]
